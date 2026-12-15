@@ -22,14 +22,15 @@ Exits are mechanical and layered: cut at −11%, sell a third at +35% and anothe
 
 | Metric | Value |
 |---|---:|
-| Net PnL | **+0.954 SOL** |
-| Fills / coins / round trips | 210 / 69 / 91 |
-| Win rate | 22.0% |
-| Max drawdown | 8.9% |
-| Guardrails | met (69 coins ≥0.01 SOL round trip, DD ≤ 50%) |
+| Net PnL | **−0.264 SOL** |
+| Fills / coins / round trips | 117 / 41 / 54 |
+| Win rate | 25.9% |
+| Max drawdown | 4.0% |
+| Fees | 0.234 SOL curve fees + 0.012 SOL transaction fees |
+| Guardrails | met (41 coins ≥0.01 SOL round trip, DD ≤ 50%) |
 | Determinism | regrade reproduced byte for byte |
 
-Variants graded locally and rejected: an aggressive first cut (6–8% entries, 10 ladder tranches, 65% cost cap, loose sleeves) scored −3.44 SOL; tightening entries/exits recovered to −1.20 SOL, allowing cooled-down re-entry of proven coins to −0.52 SOL, and aligning stake sizes to −0.10 SOL before the shipped parameters reached +0.95 SOL. Gains concentrate as pump.fun flow strategies do: the 3 best coins made 64% of the gains.
+Variants graded locally and rejected: an aggressive first cut (6–8% entries, 10 ladder tranches, 65% cost cap, loose sleeves) scored −3.44 SOL; tightening entries/exits recovered to −1.20 SOL, allowing cooled-down re-entry of proven coins to −0.52 SOL, and aligning stake sizes to −0.10 SOL in an earlier variant that was not shipped. The shipped parameters above scored −0.264 SOL on the dev window.
 
 ## Run
 
